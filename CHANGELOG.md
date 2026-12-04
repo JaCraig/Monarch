@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="4.2.1"></a>
+## [4.2.1](https://www.github.com/JaCraig/Monarch/releases/tag/v4.2.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([9996ecd](https://www.github.com/JaCraig/Monarch/commit/9996ecd1509e9c0fb76ef29138e60176b6f07d06))
+
+### Other
+
+* Merge pull request #434 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([9d9334a](https://www.github.com/JaCraig/Monarch/commit/9d9334aa0cc909db6739e0abd7d46adb296550ef))
+* Change Dependabot workflow trigger to pull_request ([7dfac28](https://www.github.com/JaCraig/Monarch/commit/7dfac285011e54d3f34144762061ba796753f28e))
+
 <a name="4.2.0"></a>
 ## [4.2.0](https://www.github.com/JaCraig/Monarch/releases/tag/v4.2.0) (2026-11-14)
 
